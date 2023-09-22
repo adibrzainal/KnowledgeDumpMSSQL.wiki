@@ -1,0 +1,1 @@
+ALTER LOGIN [old_name] WITH NAME = 'new_name';
